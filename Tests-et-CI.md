@@ -1,47 +1,45 @@
-# Tests, CI et niveaux de vérification
+# Tests et qualification V9
 
-Le dépôt contient **deux filières de vérification** qu'il ne faut pas mélanger : le lecteur Node.js et le noyau Python V32.2.
+## Bilan DEV.7 rapporté
 
-## Lecteur Node.js (0.2-alpha)
+128 scénarios automatisés : **127 réussis, aucun échec, un non exécuté** en raison de la politique locale de Chromium. La syntaxe JavaScript a été contrôlée lors de la livraison. Les essais Windows, navigateur et corpus réels ne sont pas déduits de ces résultats.
 
-```powershell
-npm run verify
-```
-
-Cette commande exécute les contrôles de syntaxe (`npm run check`) et la suite Node (`npm test`). Le workflow `.github/workflows/ci.yml` configure un job Ubuntu/Node 22, incluant un contrôle de refus du mode `public`.
-
-## Noyau Python V32.2
-
-```powershell
-python -m unittest discover -s tests_v32 -v
-python -m compileall -q encyk_v32
-```
-
-Le workflow `.github/workflows/v32-python.yml` définit une matrice **Ubuntu/Windows × Python 3.10/3.12**. **La présence d'un fichier CI n'est pas une preuve que tous ses jobs ont réussi sur le GitHub distant.**
-
-## Niveau de preuve
-
-| Niveau | Signification |
+| Domaine exercé localement selon le bilan | Exemple |
 |---|---|
-| Source présente | Le code/document existe dans le snapshot |
-| Test unitaire local | Un comportement a été exercé sur fixture |
-| Test d'intégration Windows | Une distribution précise a été exécutée sur Windows |
-| Qualification des index vivants | Le vrai corpus et les chemins du poste ont été audités |
-| Autorisation canonique | Un processus d'autorité indépendant a approuvé les états |
-| Publication | Les gates C1–C4 et opérations de production sont satisfaits |
+| Ordonnancement | Dix postes concentrés/dédiés, retours hors ordre |
+| Contrats et preuves | Limites de packs, citations, objets-entités, révisions |
+| Résilience | Crash avant/après commit et durant préparation |
+| Réemploi | Facette justifiée et idempotente |
+| Human Mesh | Curseur durable et libellés multilingues |
+| Retours DEV.7 | Reprise du lot, scellement explicite, doublon entre lots |
+| SmartAudit | Cohérence de portée, dénominateurs et confidentialité |
 
-Les notes de `MISE_A_JOUR_V32_2.md` rapportent **30 tests V32 et 15 tests historiques ciblés** sur fixtures Linux. Ce sont des résultats **de cette livraison décrite**, et non des résultats CI ou Windows vérifiés par ce wiki.
+## Charge synthétique DEV.7 rapportée
 
-## Avant une modification
+| Mesure | Résultat |
+|---|---:|
+| Assertions initiales | 400 000 |
+| Nouveaux faits acceptés | 10 000 (10 ZIP) |
+| Assertions finales | 410 000 |
+| Preuves et occurrences finales | 410 000 chacune |
+| Importation des dix retours | 2,687 s |
+| SmartAudit concurrent | 4,920 s |
+| Faits invalides / anomalies / réservations résiduelles | 0 / 0 / 0 |
+| Requêtes critiques utilisant leurs index | 4 / 4 |
 
-- Identifier le module propriétaire et le snapshot du code.
-- Ajouter des tests de non-régression dans la filière adéquate.
-- Vérifier contrats de formats, IDs, états, cas partiels et défaillances.
-- Conserver des copies des données réelles avant toute migration volontaire.
-- Ne pas confondre **documentation** avec modification d'un moteur ou installation d'un overlay.
+Ces mesures Linux sont synthétiques. Le patrimoine initial est généré directement et les dix retours passent par le moteur de la Station. Elles ne mesurent ni le temps ChatGPT ni les performances de textes réels sous Windows.
 
-### Sources du snapshot
+## Reproductibilité
 
-`package.json`, `tests_v32/`, `tests/`, `.github/workflows/ci.yml`, `.github/workflows/v32-python.yml`, `MISE_A_JOUR_V32_2.md`.
+Dans la distribution de référence vérifiée :
 
-[[Demarrage-V32]] · [[Exploitation-et-securite]]
+```powershell
+py -3 -m unittest discover -s tests -v
+py -3 -m compileall -q ENCYK_V9.py encyk_v9 tools tests
+```
+
+Pour la charge, consulter le script `tools/benchmark_combined.py` et les précautions dans la documentation livrée. Les traces de preuve sont `QUALIFICATION.txt`, `TODO_V9.csv`, `BENCHMARK_COMBINE_DEV7.json`, `COUVERTURE_IMPLEMENTATION.md`.
+
+La présence d'un test ou d'un workflow CI ne prouve pas son succès sur GitHub. Ce wiki reprend le bilan précédent, sans nouvelle exécution. La matrice distingue validation locale, qualification partielle et environnement réel.
+
+[[Qualification-terrain]] · [[Limites-et-feuille-de-route]]

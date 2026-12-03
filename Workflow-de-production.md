@@ -1,54 +1,31 @@
-# Workflow de production : de la découverte à la proposition privée
+# Workflow de production
 
-## Vue d'ensemble
-
-```text
-UNESCO + Wikidata + Wikipédia
-              │
-        Découverte ciblée
-              │
-      Candidats concept/page
-              │
-     SEL (sélection humaine/IA)
-       ├─ REJECT
-       ├─ HOLD → réexamen documenté
-       └─ SELECT
-              │
-   Acquisition de la source révisée
-              │
-     ENR (extraction de faits)
-              │
-  Contrôle du delta et des citations
-              │
-Propositions privées + reçus + erreurs
-              │
-       Révision / reprise
-              │
-  [Admission canonique : non activée]
+```mermaid
+graph TD
+  H[Human Mesh et perspectives UNESCO] --> D[Découverte bornée]
+  D --> S[SEL : pertinence]
+  S -->|SELECT| E[ENR : empreinte documentaire]
+  S -->|HOLD| R[Réexamen]
+  S -->|REJECT| J[Décision conservée]
+  E --> T[Dépôt et import transactionnel]
+  T --> P[Patrimoine commun : assertions et preuves]
+  P --> H
+  P --> A[Signaux de qualité et revue]
+  A --> C[Complément justifié si utile]
 ```
 
-## Étapes
+## Découvrir et préparer
 
-1. **Importer les références UNESCO** dans un espace de travail autorisé.
-2. **Découvrir** des pages et relations candidates depuis les index.
-3. **Sélectionner** des couples concept/page avec `SEL_...`.
-4. **Importer les décisions** en conservant les justifications et l'historique.
-5. **Préparer les sources** à partir des pages sélectionnées et de leurs révisions.
-6. **Enrichir** avec `ENR_...` en formulant des faits distinctifs avec citations probantes.
-7. **Valider la forme des réponses**, enregistrer les propositions privées et les éventuelles erreurs.
-8. **Reprendre** les cas `PARTIAL`, les `HOLD`, les corrections explicites et les découvertes supplémentaires.
-9. **Différer** toute promotion canonique jusqu'à un processus indépendant, qualifié et autorisé.
+Les index fournissent des pistes ; les curseurs permettent une exploration progressive. La sélection apprécie les candidats au regard des concepts. L'enrichissement se fonde sur les sources effectivement matérialisées et épinglées à une révision.
 
-## Deux objets qu'il ne faut jamais confondre
+La qualification locale DEV.3 a rapporté des SEL de 300 candidats et des ENR jusqu'à 60 articles, avec une enveloppe documentaire souple autour de 70 000 mots et un traitement isolé pour un article volumineux. Ce sont des capacités de préparation, pas des quotas d'assertions ni des promesses de durée de conversation. Les paramètres du pack exact prévalent.
 
-**Une mission** (`SEL` ou `ENR`) est une unité de travail dont les entrées sont figées. **Une campagne** orchestre plusieurs fenêtres et missions dans la durée. Le succès d'une mission n'établit pas la complétude d'une campagne ou d'une branche.
+## Acquérir sans freiner inutilement
 
-## Réemploi
+L'IA assimile le corpus, extrait une empreinte riche et conserve les nuances, les relations et les citations. Le système contrôle les identités, références et preuves à l'import. Un fait invalide ne doit pas annuler les autres faits valides du retour. Les erreurs et la couverture demeurent traçables.
 
-Une source déjà traitée peut être réutilisée selon sa **page, révision, empreinte, profil d'extraction et concepts couverts**. Un nouveau concept peut nécessiter un `TARGETED_COMPLEMENT` plutôt qu'une suppression du travail antérieur ou une duplication du même fait.
+## Réemployer et compléter
 
-### Sources du snapshot
+Les sources sont immuables à révision donnée. Les assertions exactes déjà présentes ne sont pas recréées en cas de collision ; des preuves ou occurrences nouvelles peuvent s'y rattacher. Une nouvelle facette justifiée ne fabrique ni assertion ni preuve. Une contradiction n'est pas effacée silencieusement. Les compléments se fondent sur une lacune réelle, pas sur un seuil arbitraire de productivité.
 
-`encyk_v32/pipeline.py`, `docs/v32/docs/11_REFERENCE_V8_IA/05_WORKFLOW_DE_BOUT_EN_BOUT.md`, `07_CONTRATS_ZIP_ET_PROMPTS.md`.
-
-[[Contrats-SEL-ENR]] · [[Qualite-et-reprises]]
+[[Bibliotheque-et-guidage-IA]] · [[Registre-et-provenance]] · [[Qualite-et-reprises]]

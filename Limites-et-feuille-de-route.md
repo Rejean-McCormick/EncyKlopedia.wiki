@@ -1,39 +1,38 @@
-# Limites et feuille de route
+# Qualification et feuille de route
 
-Ce wiki décrit un **état documentaire daté du snapshot reçu le 24 novembre 2026**. Il ne doit pas être utilisé comme preuve que l'architecture cible est déjà installée, qualifiée et autorisée à publier.
+V9 DEV.7 est un candidat de développement consolidé. L'objectif n'est pas de déclarer la V9 terminée sur la seule base du nombre de tests, mais de vérifier les exigences documentées et les parcours réels.
 
-## Capacités établies par le code présent
+**Bilan rapporté : 62 exigences LOCAL_OK sur 76 (81,6 %), 10 PARTIEL, 4 ENV_REEL.** LOCAL_OK qualifie le scénario local ciblé, pas toute une famille fonctionnelle. Le TODO intégral reste dans le pack cumulatif.
 
-- Noyau V32.2 : gestion locale de branches, candidats, missions ZIP, propositions privées, tests et outils de reprise.
-- Lecteur Node 0.2-alpha : démonstration synthétique/recherche privée, API locale de consultation, refus explicite du mode public.
-- Références de données et d'outils historiques sous `ecosystem/`, `tools/` et `docs/`.
+## Exigences ouvertes
 
-## Capacités documentées mais externes au snapshot
-
-- Station **V8 autonome** avec ses modules de campagne et ses dix postes : décrite dans la référence V8, mais **distribution séparée**.
-- Index et bases sur le poste Windows de production : chemins historiques documentés, pas leur disponibilité actuelle.
-- Services partenaires Skope, Médiathèque, Kristalizer et Framework : **externes**, à consulter via contrats qualifiés.
-
-## Travail restant à qualifier
-
-| Thème | Risque à résoudre |
+| ID | Travail restant |
 |---|---|
-| Observabilité V8 | Confirmer le code, les limites réelles et le journal de campagne sur Windows |
-| Enrichissement des grands articles | Découper proprement sans perdre révisions ni citations |
-| Reprises fines | Réparer les cas `PARTIAL` sans dupliquer les propositions |
-| Mémoire interbranches | Réutiliser une page sans perdre les liens propres à chaque concept |
-| Sources Wikidata complètes | Rattacher les statements originaux, qualifiers et références plutôt que déduire depuis le compact |
-| Revue sémantique | Contrôler sens, contradictions, biais, unités et provenance |
-| Admission Kristal | Qualifier le Kit et les autorisations d'écriture ; aujourd'hui désactivées |
-| Publication Node | Réaliser les gates C1–C4 et le dossier d'exploitation du service public |
-| Langues | Valider lexicalisations diK, grammaires GF et couverture sans invention silencieuse |
+| Q35 | Parcours de production complet dans le navigateur |
+| Q37 | Exploration multibranche et navigation des preuves dans l'interface |
+| Q42 | Adaptateurs partenaires et qualification de leurs contrats |
+| Q44 | Presse-papiers Windows et collage ChatGPT réel |
+| Q62 | Indépendance de la navigation opérateur |
+| Q64 | États et progression du moteur dans l'interface |
+| Q66 | Résilience matérielle et disque plein physique |
+| Q69 | Découverte et coûts sur les véritables index |
+| Q71 | Qualification sécurité navigateur |
+| Q75 | SmartAudit intégral et instrumentation restante |
+| Q38 | Pilote réel Éducation |
+| Q39 | Campagne UNESCO sur plusieurs vagues |
+| Q40 | Performances Windows réelles |
+| Q47 | Lecteur Wikidata intégral BZIP2 réel |
 
-## La complétude n'est pas un simple quota
+Les dix premières lignes sont partielles ; les quatre dernières relèvent de l'environnement réel. Ces identifiants et résumés reprennent la matrice rapportée DEV.7, pas une nouvelle recette du code.
 
-Une branche peut avoir toutes ses pages candidates traitées et rester scientifiquement lacunaire. Les compteurs `SELECT`, `ENR`, `DRAFT`, citations structurées et importations réussies sont nécessaires pour piloter la production, **pas suffisants pour annoncer une encyclopédie achevée**.
+## Priorités
 
-### Sources du snapshot
+1. Prévol isolé sur les index et ressources réels.
+2. Recette du navigateur et des transferts Windows.
+3. Pilote documentaire Éducation, avec preuves vérifiées.
+4. Campagne de dix perspectives dédiées sur plusieurs vagues ; mesures de performance.
+5. Intégrations partenaires et approfondissement de l'instrumentation, sans fabriquer d'autorité canonique.
 
-`docs/v32/docs/11_REFERENCE_V8_IA/11_ROADMAP_ET_DECISIONS.md`, `docs/RELEASE_GATES.md`, `docs/v32/docs/01_ECOSYSTEME/03_FRONTIERES_ET_HISTORIQUE.md`.
+Une branche n'est pas « terminée scientifiquement » lorsque son stock est épuisé ou que ses indicateurs atteignent un objectif. La publication est un chantier d'autorité distinct.
 
-[[Projet-et-perimetre]] · [[Qualite-et-reprises]]
+[[Qualification-terrain]] · [[Tests-et-CI]] · [[Federation-Kristal-et-diK]]

@@ -1,43 +1,21 @@
-# Fédération Kristal, diK et réalisation linguistique
+# Fédération et écosystème Kristal
 
-## Frontière canonique
+EncyKlopedia produit un patrimoine privé, traçable et réutilisable. Les autorités de connaissance et les applications partenaires conservent leurs responsabilités et leurs contrats natifs.
 
-Le **Kristal Framework / Authoring Kit** demeure l'autorité des identités et états admis (KQ, KP, KA, KS). EncyK produit des **propositions privées** et des vues de travail ; il ne doit pas inventer une nouvelle autorité canonique.
+| Composant | Frontière de responsabilité |
+|---|---|
+| EncyKlopedia V9 | Acquisition, Human Mesh, facettes, preuves et projections privées |
+| Kristal Framework / Authoring Kit | Identités et états canoniques admis selon leurs contrats |
+| Konstellation | Navigation et projections relationnelles dérivées |
+| diK / GF | Identités lexicales, liaisons et réalisation linguistique, selon contrats qualifiés |
+| Spek, Koreograph, SemantiK, UCKK | Partenaires de l'écosystème ; capacités propres à qualifier |
 
-`encyk_v32/federation.py` fournit des outils d'inventaire et de consultation des îlots. La documentation V32.2 précise que **l'admission via Kit reste désactivée jusqu'à qualification des contrats**.
+## État rapporté de l'interopérabilité
 
-## Relations d'identité
+DEV.4 a introduit une projection privée de traçabilité Konstellation conforme au schéma natif épinglé `navigation-projection` 1.0. Elle conserve les identifiants locaux, les références des assertions, des sources et des preuves. La conformité du JSON Schema a été testée ; le rendu dans l'application partenaire ne l'a pas été. Les autres contrats ne doivent pas être déclarés intégrés sur la seule base d'un export générique.
 
-Une branche UNESCO, un concept, un QID Wikidata et une identité locale Kristal ne sont pas le même objet. Plusieurs correspondances sont possibles, parfois ambiguës, et exigent un arbitrage.
+Les contrats UCKK et SemantiK nécessitent notamment des états Kristal natifs et des autorités supplémentaires. Ne pas inventer des KQ, KP, KA ou KS pour satisfaire artificiellement un schéma. Un QID et une identité locale ne sont pas équivalents à une admission. La traduction ou la réalisation grammaticale d'une phrase n'ajoute pas un fait canonique.
 
-### Registre fédéré diK V5.9
+L'export privé est distinct de la publication ; l'autorité d'admission et les droits de diffusion doivent être explicitement qualifiés.
 
-Le document `docs/v32/docs/13_DIK_INTEROP/00_REGISTRE_FEDERE_V59.md` décrit un **précontrôle candidat en lecture seule**. Il distingue les identités locales `namespace_id` + `KQ/KP` des alignements externes `Q/P`. Un rapprochement exact signalé par une autre application ne vaut pas admission automatique dans EncyK.
-
-## Chaîne linguistique projetée
-
-La cible architecturale sépare :
-
-```text
-Identité et assertion sémantique approuvées (Framework)
-                   │
-        Projection de lecture dérivée
-                   │
-     Liaisons lexicales revues (diK)
-                   │
-   Réalisation grammaticale typée (GF)
-                   │
-       Texte affichable par langue
-```
-
-Les composantes lexicales (Kaikki, UniMorph, Wikidata Lexemes), les dictionnaires diK et le GF Wordbench sont mentionnés dans les travaux préparatoires. **La qualification d'une réalisation multilingue de production reste un projet**, pas une propriété de l'alpha déjà certifiée.
-
-## Règle de gouvernance
-
-Ne jamais traiter une phrase bien formée ou traduite comme une nouvelle assertion canonique. L'absence de traduction ou de construction grammaticale fiable doit rester visible au lecteur.
-
-### Sources du snapshot
-
-`encyk_v32/federation.py`, `docs/ARCHITECTURE.md`, `docs/LANGUAGE_ARCHITECTURE.md`, `docs/v32/docs/09_FEDERATION_KRISTAL/`, `docs/v32/docs/13_DIK_INTEROP/00_REGISTRE_FEDERE_V59.md`.
-
-[[Architecture-et-composants]] · [[Lecteur-Node-et-publication]]
+[[Lecteur-Node-et-publication]] · [[Registre-et-provenance]] · [[Limites-et-feuille-de-route]]

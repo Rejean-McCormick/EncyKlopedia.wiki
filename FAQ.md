@@ -1,43 +1,25 @@
 # FAQ et diagnostics
 
-### Ce dépôt contient-il la station V8 entière ?
+**V9 est-il prêt pour la production définitive ?** Non. DEV.7 est un candidat consolidé ; 14 exigences restent ouvertes, dont les essais de terrain.
 
-**Non, pas dans le snapshot examiné.** Le noyau `encyk_v32/` et les documents V8 sont présents, mais la distribution autonome avec son code de station complet doit être vérifiée séparément.
+**Le Human Mesh remplace-t-il les 88 branches ?** Non. Il relie les identités et contributions ; les branches sont des perspectives sur le patrimoine commun.
 
-### Le fichier `EncyKlopedia.pyw` lance-t-il la station V8 ?
+**Une assertion peut-elle appartenir à plusieurs branches ?** Oui, par ses facettes justifiées, sans duplication de l'identité de l'assertion.
 
-Il lance l'**interface du noyau V32** de ce dépôt. La station V8 a un lanceur et un code propres à sa distribution autonome.
+**Le mode dédié change-t-il quand j'ouvre une autre branche ?** Non, c'est le comportement prévu et testé au niveau moteur. La recette complète du navigateur reste ouverte.
 
-### Peut-on publier les propositions `DRAFT` ?
+**La bibliothèque est-elle la même pour dix conversations ?** Oui, lorsqu'elles utilisent la même version qualifiée. Transmettre les missions individuelles avec leurs instructions exactes.
 
-**Non.** Une proposition privée n'est pas une admission canonique, et l'alpha Node refuse la publication publique réelle.
+**Un lot interrompu doit-il être recommencé ?** Non. DEV.7 permet de reprendre ses positions manquantes ; une clôture partielle est explicite.
 
-### `SELECT` signifie-t-il que le fait est vérifié ?
+**Un ZIP altéré doit-il être classé comme refus documentaire ?** Non. C'est un incident de stockage qui exige un diagnostic et la préservation du dépôt.
 
-**Non.** `SELECT` indique la pertinence documentaire d'une association page/concept. L'extraction, les preuves, la revue et l'admission sont des étapes distinctes.
+**Une citation littérale prouve-t-elle que le fait est scientifiquement vrai ?** Non. Elle permet la traçabilité ; la pertinence et l'interprétation restent à apprécier.
 
-### Une citation qui apparaît mot pour mot dans le Wikitext est-elle suffisante ?
+**Les données historiques sont-elles automatiquement migrées ?** Non. Le pilote V9 est indépendant. Les anciennes acquisitions sont conservées séparément.
 
-Elle fournit une **traçabilité formelle**, mais il faut encore vérifier que son sens justifie l'assertion et que les nuances, dates et unités sont correctement utilisées.
+**Peut-on publier les assertions privées ?** Pas du seul fait qu'elles existent dans V9. Les autorités et droits de publication doivent être qualifiés.
 
-### Faut-il télécharger Wikipédia/Wikidata pour lancer les tests ?
+**Le ZIP du wiki est-il un installateur ?** Non. Il contient les pages de documentation et le script de synchronisation conservé. Utiliser le pack cumulatif de code et documentation pour le prévol.
 
-Les **tests synthétiques** et la compilation du noyau ne devraient pas demander les index de production. En revanche, la découverte et l'extraction **réelles** dépendent des corpus/index configurés.
-
-### Comment traiter un retour `PARTIAL` ?
-
-Conserver ce qui a été validé, consulter `import_errors`, identifier les lacunes et utiliser la reprise ou la correction explicitement prévue par le contrat. Ne pas supprimer le résultat partiel.
-
-### Peut-on utiliser ce Wiki pour installer un overlay V8 ?
-
-Non. Ce paquet contient **uniquement de la documentation GitHub Wiki** et un outil de publication du wiki. Il n'est **pas** un retour SEL/ENR, une migration ni un patch de la station.
-
-### Quel est le bon dépôt GitHub ?
-
-Le snapshot contient un avertissement dans `docs/GITHUB_SETUP.md` : le nom `Rejean-McCormick/EncyKlopedia` a été utilisé par **un ancien dépôt** et ne doit pas être écrasé sans vérification. Le wiki doit être publié seulement dans le dépôt confirmé par son propriétaire.
-
-### D'où viennent les faits de ce wiki ?
-
-Du **snapshot du dépôt transmis**, principalement `README.md`, `AGENTS.md`, `encyk_v32/`, `src/`, `docs/ARCHITECTURE.md`, `docs/RELEASE_GATES.md` et les références sous `docs/v32/`.
-
-[[Home]] · [[References-du-depot]]
+[[Home]] · [[Demarrage-V9]] · [[Limites-et-feuille-de-route]]

@@ -1,37 +1,24 @@
 # Projet et périmètre
 
-## Mission
+EncyKlopedia organise l'acquisition de connaissances encyclopédiques sous une forme structurée, consultable et traçable. V9 privilégie une base sémantique commune centrée sur les humains plutôt qu'une juxtaposition de patrimoines indépendants par discipline.
 
-EncyKlopedia a pour ambition de produire une encyclopédie structurée autour des **88 branches thématiques UNESCO**. Le travail consiste notamment à découvrir les sujets pertinents, examiner les correspondances article–concept, extraire des faits de sources identifiées et conserver les résultats dans un registre privé traçable. Une autre partie du dépôt prépare un **lecteur public en lecture seule**, mais **sa publication réelle est actuellement bloquée**.
+## Les unités de connaissance
 
-## Trois ensembles à distinguer
+- Les **personnes** et les autres entités donnent des points d'ancrage stables aux connaissances.
+- Les **assertions** décrivent des faits ou relations documentés, avec leur contexte et leurs preuves.
+- Les **facettes UNESCO** permettent de consulter et produire selon des perspectives thématiques multiples.
+- Les **sources** conservent la révision exacte sur laquelle repose l'acquisition.
 
-| Ensemble | État établi dans le snapshot | Fonction |
-|---|---|---|
-| **Noyau EncyK V32.2** (`encyk_v32/`) | Code Python présent | Registre local, sources indexées, découverte, packs de sélection/enrichissement, import et récupération |
-| **Lecteur EncyKlopedia 0.2.0-alpha.1** (`src/`, `public/`, `package.json`) | Code Node.js présent | Démonstration locale ou recherche UNESCO privée non approuvée, jamais service public de production |
-| **Station autonome V8** | **Documentation**, mais distribution exécutable séparée | Campagnes, vue de production et dix postes ; vérifier le ZIP V8 réellement installé |
+Le Human Mesh est un axe transversal, pas une obligation de rattacher artificiellement chaque assertion à une personne : un phénomène naturel ou une propriété mathématique peut avoir sa propre identité. Les contributions humaines qui les documentent, les nomment ou les découvrent sont reliées lorsqu'elles sont étayées.
 
-Ce tableau est essentiel : **un document de V8 n'établit pas que son moteur se trouve dans ce dépôt**. De même, un ancien script V27/V30 est une trace de fonctionnalité historique, pas nécessairement un module actif.
+## Acquisition et amélioration
 
-## Ce que le dépôt n'est pas
+Le premier jet privilégie l'assimilation du corpus et une empreinte riche. Une collision d'identité exacte ne justifie pas de réécrire un fait déjà conservé ; les preuves et occurrences supplémentaires peuvent être associées au patrimoine existant. Une contradiction authentique ne doit pas être effacée au motif qu'elle contredit une proposition antérieure. La consolidation détaillée fait l'objet d'un travail ultérieur, documenté et réversible.
 
-- Un importateur autorisé à publier les faits contenus dans un `ENR`.
-- Un remplacement de **Skope**, **Kristalizer**, du **Kristal Framework** ou de la **Médiathèque**.
-- Un miroir du corpus Wikipédia/Wikidata mondial ou des bases Windows vivantes.
-- Une preuve que les 88 branches sont scientifiquement complètes.
-- Un serveur Internet public prêt à déployer.
+## Limites d'autorité
 
-## Principes de conception
+EncyKlopedia acquiert des assertions privées. Le Kristal Framework et son processus d'admission restent distincts ; l'exposition publique exige une autorisation spécifique. Les 88 branches ne sont ni une certification d'exhaustivité ni 88 canons séparés.
 
-1. **Distinction des identités :** branche UNESCO, concept, QID Wikidata, page Wikipédia, assertion et îlot Kristal sont différents.
-2. **Provenance :** conserver identifiants, révisions, textes et preuves associés à chaque mission.
-3. **Rôles séparés :** acquisition privée d'un côté, approbation et publication canonique de l'autre.
-4. **Reprise sans perte :** préserver les retours partiels, les erreurs et les versions antérieures.
-5. **Sources externes intactes :** lecture indexée préférée à la copie ou à la réécriture de corpus.
+Le nouveau système ne reprend pas automatiquement les anciennes acquisitions. Les archives demeurent distinctes ; seul un amorçage humain dûment vérifié et les références autorisées sont prévus pour un pilote neuf.
 
-## Documentation de référence
-
-`README.md`, `AGENTS.md`, `docs/v32/docs/11_REFERENCE_V8_IA/00_INDEX.md`, `docs/ARCHITECTURE.md`.
-
-[[Architecture-et-composants]] · [[Limites-et-feuille-de-route]]
+[[Human-Mesh]] · [[Architecture-et-composants]] · [[Federation-Kristal-et-diK]]

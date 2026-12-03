@@ -1,38 +1,41 @@
-# EncyKlopedia — Wiki du dépôt
+# EncyKlopedia V9
 
-**EncyKlopedia** est un écosystème documentaire et logiciel consacré à l'acquisition, à la structuration et à la restitution de connaissances encyclopédiques. Son périmètre thématique vise **88 branches UNESCO**. Il relie des sources externes (UNESCO, Wikidata, Wikipédia) à un **registre privé de propositions**, et étudie leur intégration future à des états de connaissance qualifiés au moyen de Kristal.
+**Une encyclopédie structurée autour des humains, de leurs contributions et de leurs relations avec les connaissances.**
 
-> **État de cette documentation — snapshot fourni le 24 novembre 2026.** Ce dépôt contient notamment le **noyau Python V32.2**, des outils historiques de collecte et production, et un **lecteur Node.js 0.2.0-alpha.1**. La **station autonome V8** utilisée dans le workflow à dix postes est distribuée **séparément** : sa documentation est présente ici, mais **pas son code exécutable complet**. Ce wiki ne prétend pas avoir vérifié les chemins, les index ni la base en cours d'exécution sur Windows.
+EncyKlopedia construit un patrimoine documentaire commun à partir de Wikipédia, Wikidata et du thésaurus UNESCO. Les **88 branches et 4 500 concepts** constituent des perspectives sur ce patrimoine ; le **Human Mesh**, appelé espace 89, en est le tissu relationnel transversal. Une personne, une source et une assertion ne sont pas dupliquées simplement parce qu'elles intéressent plusieurs branches.
 
-## Parcours rapide
+## État du projet — 3 décembre 2026
 
-| Je cherche à… | Lire |
+La référence de développement est **V9 DEV.7** (`9.0.0-dev.7`), avec la documentation finale V9 2.0. C'est une livraison autonome de développement, pas une version de production qualifiée ni une mise à jour de la base V8. Le registre natif utilise le schéma `encyk.v9.registry/3`.
+
+| Indicateur de qualification rapporté | Résultat |
+|---|---:|
+| Scénarios automatisés réussis | 127 / 128 |
+| Échecs | 0 |
+| Scénario navigateur non exécuté | 1 |
+| Exigences validées localement | 62 / 76 |
+| Exigences partielles | 10 |
+| Exigences nécessitant le terrain | 4 |
+
+Les chiffres proviennent du bilan de livraison DEV.7 ; ils ne sont pas des mesures du registre vivant ni une nouvelle exécution des tests. Voir [[Tests-et-CI]] et [[Limites-et-feuille-de-route]].
+
+## Parcours
+
+| Pour… | Page |
 |---|---|
-| Comprendre le produit, ses limites et ses générations | [[Projet-et-perimetre]] |
-| Identifier les modules et leurs responsabilités | [[Architecture-et-composants]] |
-| Installer ou diagnostiquer le noyau Python du dépôt | [[Demarrage-V32]] |
-| Comprendre la station de production V8 | [[Station-V8-et-campagnes]] |
-| Comprendre les 88 branches et les sources | [[Branches-UNESCO]] · [[Sources-et-index]] |
-| Suivre les missions ChatGPT | [[Workflow-de-production]] · [[Contrats-SEL-ENR]] |
-| Vérifier les données, les statuts et les citations | [[Registre-et-provenance]] · [[Qualite-et-reprises]] |
-| Comprendre le lecteur web et les limites de publication | [[Lecteur-Node-et-publication]] |
-| Voir les tests et les consignes de maintenance | [[Tests-et-CI]] · [[Exploitation-et-securite]] |
-| Contribuer sans confondre données privées et canon | [[Contribuer-et-tracer]] |
+| Comprendre le modèle | [[Projet-et-perimetre]] · [[Architecture-et-composants]] |
+| Explorer les humains et leurs contributions | [[Human-Mesh]] · [[Branches-UNESCO]] |
+| Préparer un pilote isolé | [[Demarrage-V9]] · [[Qualification-terrain]] |
+| Produire avec dix conversations | [[Station-V9-et-campagnes]] · [[Workflow-de-production]] |
+| Assimiler le corpus et restituer une empreinte Kristal | [[Contrats-SEL-ENR]] · [[Bibliotheque-et-guidage-IA]] |
+| Examiner les preuves, les filtres et la qualité | [[Registre-et-provenance]] · [[Qualite-et-reprises]] |
+| Diagnostiquer la production | [[SmartAudit]] · [[Exploitation-et-securite]] |
+| Relier les partenaires sans confondre leurs autorités | [[Federation-Kristal-et-diK]] · [[Lecteur-Node-et-publication]] |
 
-## Principe fondamental
+## Principes
 
-La chaîne **candidat → sélection → proposition sourcée → révision éventuelle → admission autorisée** comporte des étapes de nature différente :
+L'acquisition vise la richesse documentaire et la fidélité au corpus. Les contrôles sont placés aux frontières stratégiques : identité des missions, provenance, cohérence des écritures et séparation des autorités. Les signaux de qualité servent à orienter le travail ultérieur, pas à imposer un quota de faits ni à certifier scientifiquement les contenus.
 
-- une **correspondance UNESCO–Wikidata** reste une piste d'appariement ;
-- une **page Wikipédia** est une source potentielle, pas un fait admis ;
-- une **citation littéralement présente** n'est pas automatiquement une preuve scientifique suffisante ;
-- une proposition **`DRAFT`** reste **privée** ;
-- **aucune admission canonique** n'est autorisée par le seul retour d'un pack `SEL` ou `ENR`.
+Une assertion privée, même correctement citée, n'est pas une admission canonique. Aucune publication publique n'est autorisée par la seule production V9.
 
-Le wiki documente les **capacités présentes**, l'**historique** et les **perspectives** sans les confondre.
-
-## Sources internes prioritaires
-
-Dans le dépôt : `README.md`, `AGENTS.md`, `MISE_A_JOUR_V32_2.md`, `encyk_v32/`, `docs/v32/docs/11_REFERENCE_V8_IA/00_INDEX.md`, `docs/ARCHITECTURE.md` et `docs/RELEASE_GATES.md`.
-
-[[Glossaire]] · [[Limites-et-feuille-de-route]] · [[References-du-depot]]
+[[Glossaire]] · [[References-du-depot]]

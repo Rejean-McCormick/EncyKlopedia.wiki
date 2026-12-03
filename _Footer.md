@@ -1,1 +1,1 @@
-**EncyKlopedia — Wiki documentaire du snapshot du 24 novembre 2026.** Propositions privées ≠ canon admis. Fonctions V8 autonomes à vérifier dans leur distribution. [[Home]] · [[References-du-depot]]
+**EncyKlopedia V9 — documentation DEV.7, 3 décembre 2026.** Patrimoine privé ≠ canon admis. Qualification terrain et publication distinctes. [[Home]] · [[References-du-depot]]

@@ -1,33 +1,32 @@
-# Glossaire
+# Glossaire V9
 
-| Terme | Définition dans le périmètre du dépôt |
+| Terme | Définition |
 |---|---|
-| **Branche UNESCO** | Domaine thématique de classification, parmi 88 espaces cibles |
-| **Concept UNESCO** | Entrée du thésaurus associée à une ou plusieurs branches |
-| **SKOS** | Vocabulaire de représentation de concepts et relations, notamment hiérarchiques ou associatives |
-| **P3916** | Propriété Wikidata utilisée dans certains rapprochements candidats avec le thésaurus UNESCO |
-| **QID** | Identifiant d'entité Wikidata ; une référence externe, pas une identité Kristal |
-| **`page_id`** | Identifiant d'une page Wikipédia dans les index consultés |
-| **`revision_id`** | Version de la page à laquelle rattacher le texte et les citations |
-| **Candidat** | Association branche/concept/page à examiner |
-| **`SEL`** | Mission de sélection documentaire avec décisions `SELECT`/`REJECT`/`HOLD` |
-| **`ENR`** | Mission d'enrichissement, avec faits extraits et citations |
-| **`HOLD`** | Décision reportée faute de contexte suffisant |
-| **`PARTIAL`** | Résultat incomplet ou partiellement importé, à reprendre sans perdre les acquis valides |
-| **`DRAFT`** | Proposition privée non admise au canon |
-| **`SUPERSEDED`** | Proposition conservée historiquement mais remplacée par une correction |
-| **`source_quote`** | Passage cité littéralement dans la source autorisée |
-| **`source_locator`** | Repère identifiant le lieu du passage cité |
-| **`source_coverage`** | État du traitement documentaire par article dans un retour ENR |
-| **Skope** | Outil externe lié à Wikidata et à l'exploration de graphe |
-| **Médiathèque** | Infrastructure externe de références et de préservation des sources |
-| **Kristal / Kit** | Modèle/autorité d'identité et d'admission sémantique, séparé du registre privé EncyK |
-| **diK** | Infrastructure lexicale fédérée en préparation, distincte de l'autorité d'admission |
-| **GF** | Grammatical Framework, évoqué comme chaîne future de réalisation linguistique |
-| **Wiki GitHub** | Dépôt de pages Markdown distinct du dépôt principal du code |
+| Human Mesh | Tissu transversal d'identités humaines et de relations documentées ; espace 89 |
+| Branche UNESCO | Perspective thématique parmi 88 |
+| Concept UNESCO | Entrée du thésaurus ; unité de classification |
+| Facette | Association d'une assertion à une branche et un concept |
+| QID | Identité externe Wikidata, non identifiant canonique Kristal |
+| P31 = Q5 | Déclaration Wikidata utilisée pour identifier un humain |
+| P3916 | Correspondance candidate avec le thésaurus UNESCO |
+| Candidat | Piste documentaire à sélectionner ou enrichir |
+| SEL | Mission de sélection de pertinence |
+| ENR | Mission d'enrichissement documentaire |
+| Empreinte Kristal | Restitution structurée et fidèle des connaissances du corpus |
+| Assertion | Fait ou relation privée structurée |
+| Preuve | Passage source localisé et rattaché à une assertion |
+| Occurrence | Trace d'acquisition dans une mission |
+| Révision | Version précise du document source |
+| Réservation | Protection contre un traitement concurrent de la même page |
+| Reçu | Trace durable du résultat d'un retour |
+| Lot scellé | Dépôt groupé explicitement clôturé pour traitement |
+| HOLD / BLOCKED | Cas à réexaminer ou source bloquée, selon contrat |
+| NOISE | Filtrage documentaire par perspective, simulable et réversible |
+| Réemploi | Réutilisation d'une source ou d'une assertion avec provenance |
+| SmartAudit | Diagnostic de production et du patrimoine, sans décision scientifique automatique |
+| N/D | Mesure non disponible ou non exécutée |
+| LOCAL_OK / PARTIEL / ENV_REEL | Catégories de la matrice de qualification |
+| Canon | États admis par une autorité distincte du patrimoine privé |
+| Projection | Vue dérivée ne conférant pas d'admission |
 
-### Sources du snapshot
-
-`docs/v32/docs/00_DEMARRAGE_IA/03_GLOSSAIRE.md`, `docs/v32/docs/11_REFERENCE_V8_IA/00_INDEX.md`, `docs/ARCHITECTURE.md`.
-
-[[Home]]
+[[Home]] · [[Registre-et-provenance]]

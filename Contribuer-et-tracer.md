@@ -1,38 +1,24 @@
 # Contribuer et documenter une évolution
 
-## Avant de proposer une modification
+## Référence de développement
 
-1. Lire `AGENTS.md`, `README.md` et le chapitre pertinent de `docs/v32/docs/11_REFERENCE_V8_IA/`.
-2. Décrire la **version et les fichiers réellement examinés**.
-3. Distinguer une **constatation dans le code** d'une **observation sur un poste Windows** ou d'un **objectif futur**.
-4. Vérifier si la responsabilité appartient à EncyK ou à un projet externe (Skope, Kristal Framework, Médiathèque, diK).
-5. Fournir des tests ciblés et des preuves de non-régression pour tout code modifié.
+Utiliser le pack cumulatif V9, la documentation finale 2.0 et la matrice `TODO_V9.csv`. Consulter `docs/v9/00_INDEX.md`, `DOCUMENTATION_V9_INTEGRALE.md` et les contrats exacts avant de modifier le code. Ne pas assimiler un ancien exemple V32 ou V8 à une interface V9.
 
-## Rapport de changement recommandé
+Une contribution précise la version, le périmètre, le module propriétaire, le problème, les fichiers modifiés et les preuves de vérification. Les résultats synthétiques, observations terrain, exécutions partenaires et objectifs sont distingués. Les exigences partielles ne sont pas clôturées sans preuve du scénario correspondant.
 
-- **Objet et périmètre** : problème, version, composant propriétaire.
-- **Sources et preuves** : fichiers, contrats, reproductibilité.
-- **Différences apportées** : chemins réellement créés ou changés.
-- **Vérification** : commandes exécutées et résultats, ou tests non effectués.
-- **Risques et inconnues** : chemins locaux, dépendances, statut de publication.
-- **Plan de retour arrière** : copies de sécurité du code ou des données si nécessaire.
+Préserver l'identité du patrimoine, les sources immuables, les réservations, les reçus, la séparation des autorités et les acquis antérieurs. Éviter les contrôles redondants qui freinent l'empreinte documentaire. Toute modification de schéma ou de contrat nécessite une décision explicite et une recette adéquate.
 
-## Règles de contribution documentaire
+## Éditer et synchroniser le wiki
 
-- Préserver les noms de contrat **effectifs** des ZIP et les versions de format.
-- Ne pas remplacer les anciennes preuves par un chiffre plus récent sans source datée.
-- Ne pas déduire une autorisation d'un nom de dossier `canon/`, d'un `QID` ou d'un résultat `processed`.
-- Ne pas ajouter d'extrait privé ou de secret dans un wiki GitHub potentiellement public.
-- Les corrections de documentation **ne déclenchent jamais** production, import, migration ni admission.
+Le wiki GitHub est un dépôt Git distinct du code (`REPOSITORY.wiki.git`). Les noms de pages sont stables ; les fichiers `Home.md`, `_Sidebar.md` et `_Footer.md` structurent la navigation. Le script `GitSink.bat` fourni dans l'archive originale est conservé sans modification. Il indexe **tous** les changements du dépôt où il est exécuté, puis commit et push : vérifier le dépôt distant et examiner les changements avant de le lancer.
 
-## Éditer ce Wiki
+```powershell
+git remote -v
+git status --short
+git diff --stat
+git diff
+```
 
-Ce wiki est un **dépôt Git distinct** du code principal (`REPOSITORY.wiki.git`). Les changements du wiki ne modifient pas le noyau ou le lecteur. Les pages ont des noms Markdown stables, notamment `Home.md`, `_Sidebar.md` et `_Footer.md`.
-
-**Avant publication**, vérifier que le dépôt distant est bien le **nouveau projet EncyKlopedia** : `docs/GITHUB_SETUP.md` indique qu'un compte/référentiel homonyme a auparavant désigné un **ancien dépôt d'acquisition**, qui ne doit pas être écrasé.
-
-### Sources du snapshot
-
-`AGENTS.md`, `docs/GITHUB_SETUP.md`, `docs/v32/docs/11_REFERENCE_V8_IA/12_PASSATION_IA.md`, `docs/v32/docs/11_REFERENCE_V8_IA/13_REGISTRE_DES_PREUVES.md`.
+Le ZIP de wiki n'est ni un patch de code ni un retour de mission. Ne pas publier de données privées ou de secrets. Une modification du wiki ne déclenche pas la production, la migration ni l'admission canonique.
 
 [[References-du-depot]] · [[Tests-et-CI]]

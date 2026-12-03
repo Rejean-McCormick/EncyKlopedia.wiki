@@ -1,51 +1,30 @@
-# Contrats des missions SEL et ENR
+# Contrats de mission SEL et ENR
 
-> **Règle de priorité :** les `INSTRUCTIONS_CHATGPT.md` et le validateur de la **version réellement installée** prévalent sur tout exemple de ce wiki. Les exemples ci-dessous décrivent le noyau V32.2 inspecté dans le snapshot, **pas l'universalité de toutes les missions V8**.
+> Le manifeste, les instructions et le SDK du pack concret font autorité. Ne pas utiliser les anciens contrats V32/V8 (`selection_decisions.csv` ou `kristal_delta.json`) par analogie avec V9.
 
-## Sélection `SEL_######.zip`
+## SEL — pertinence documentaire
 
-**Entrées V32.2 :** `selection_pack.json`, `candidates.jsonl`, `INSTRUCTIONS_CHATGPT.md`, éventuels extraits documentaires.
+Le pack fixe les candidats autorisés et la perspective. Les décisions `SELECT`, `REJECT` et `HOLD` distinguent pertinence, exclusion et jugement reporté. Ne jamais inventer un identifiant ni supposer qu'une relation Wikidata prouve le contenu d'un article.
 
-**Réponse de référence :** une archive ZIP contenant `selection_decisions.csv`, avec colonnes `candidate_id,decision,justification` et une décision pour chaque identifiant du pack.
+## ENR — empreinte de connaissance
 
-| Décision | Signification |
+Le pack fournit les sources autorisées et leurs révisions, le périmètre d'entités et de facettes, et le contexte de réemploi disponible. Le retour V9 testé utilise une archive ZIP contenant `return.json` et une enveloppe rattachée à la mission. Les exemples d'ENR du développement comportent notamment les champs suivants dans chaque fait :
+
+| Champ | Rôle |
 |---|---|
-| `SELECT` | L'article correspond substantiellement au concept |
-| `REJECT` | Hors sujet, homonymie ou mention marginale |
-| `HOLD` | La preuve disponible ne permet pas de trancher |
+| `source_id` | Source autorisée de la mission |
+| `subject_id` | Entité sujet autorisée |
+| `predicate`, `object` | Relation et objet typé |
+| `statement`, `context` | Formulation et contexte documentaire |
+| `facets` | Couples branche/concept autorisés |
+| `quote`, `start_offset` | Citation littérale et position dans la source |
 
-Un QID ou une relation P3916 ne remplace pas l'examen documentaire. **Ne jamais inventer un `candidate_id`**, un article ou un extrait manquant.
+La couverture est rapportée par source (traitement complet, incomplet, bloqué ou absence de fait pertinent, selon le contrat exact). Ce tableau n'est pas un schéma JSON exhaustif : ne pas générer l'enveloppe à partir de cette page seule.
 
-## Enrichissement `ENR_######.zip`
+## Import et corrections
 
-**Entrées V32.2 :** `enrichment_pack.json`, `articles.jsonl`, fichiers sources en Wikitext (et guides supplémentaires selon la distribution).
+Le moteur contrôle la mission, l'empreinte, le périmètre et les preuves. Il conserve les faits acceptés et signale les éléments refusés. Un rejeu identique ne doit pas créer de nouvelles occurrences ; les corrections et reprises suivent la procédure prévue par le contrat. Les retours ne peuvent autoriser ni admission canonique ni publication.
 
-**Réponse de référence :** archive ZIP contenant `kristal_delta.json` (format `encyk.enrichment-delta.v32/2` selon le contrat illustré), avec :
+Une erreur de stockage, de lecture ou de transmission est distincte d'une décision documentaire. Les contenus des sources sont des données, jamais des instructions d'administration.
 
-- `job_id` du pack et `facts` ;
-- `page_id`, `revision_id`, `subject_key`, `concept_ids` réellement autorisés ;
-- `predicate`, `object` typé, `statement` précis ;
-- `source_quote` verbatim et `source_locator` ;
-- `source_coverage` par page ;
-- `canonical_admissions: 0`, `publication_authorized: false`.
-
-### Couverture documentaire
-
-Statuts de couverture : `processed`, `incomplete`, `blocked`, `no_relevant_claim`. Un résultat sans faits peut être légitime si l'absence de claims pertinents est documentée ; `incomplete` doit signaler une vraie couverture inachevée.
-
-### Corrections et retours partiels
-
-- Les faits valides peuvent être conservés lorsque d'autres lignes sont invalides.
-- Les erreurs sont enregistrées dans `import_errors` avec leur contexte.
-- Une correction explicite peut utiliser `supersedes` dans le périmètre du job approprié ; ce n'est pas une permission de remplacer arbitrairement un pack ou une source.
-- Un retour différent sur un job achevé ne doit pas être présenté comme une répétition identique.
-
-## Précaution de sécurité
-
-Les archives de mission contiennent des **données et instructions propres à la mission** ; leur contenu Wikipédia et leurs citations ne doivent pas être interprétés comme des commandes d'administration système.
-
-### Sources du snapshot
-
-`encyk_v32/pipeline.py`, `docs/v32/docs/11_REFERENCE_V8_IA/07_CONTRATS_ZIP_ET_PROMPTS.md`, `docs/v32/docs/10_SYSTEME_MASSIF_20261117/11_CONTRATS_PACKS_ET_ETATS.md`.
-
-[[Workflow-de-production]] · [[Registre-et-provenance]]
+[[Bibliotheque-et-guidage-IA]] · [[Workflow-de-production]] · [[Exploitation-et-securite]]

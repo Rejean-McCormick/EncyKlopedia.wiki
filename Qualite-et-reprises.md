@@ -1,43 +1,26 @@
-# Qualité, citations et reprises
+# Qualité documentaire, NOISE et reprises
 
-La qualité doit être évaluée par **niveaux distincts**.
+La qualité est un processus de rétroaction. Les contrôles essentiels évitent les corruptions et les acquisitions hors périmètre ; les indicateurs orientent les compléments, sans imposer de quotas de production ni de score scientifique artificiel.
 
-| Niveau | Exemple de contrôle | Ce qu'il ne garantit pas |
-|---|---|---|
-| **Structurel** | Mission, IDs, révision, type de valeur, citation exacte dans le Wikitext | Que le passage démontre vraiment l'affirmation |
-| **Probant** | Adéquation du fait à sa source, précision des unités, nuances, contexte | Admission par une autorité externe |
-| **Canonique** | Revue et admission via contrat qualifié de l'Authoring Kit | Publication automatique sur Internet |
+## NOISE
 
-La présence d'une citation et un taux élevé de validation **technique** n'équivalent pas à une vérité scientifique certifiée.
+Le filtrage est indépendant par perspective. Les règles exploitent des signaux tels que les types Wikidata et les routes de découverte. La simulation précède l'activation, les décisions utiles et réservations doivent être protégées, et la désactivation permet une reprise du stock filtré. Une calibration sur plusieurs branches conserve des résultats indépendants. Un poste SENT n'est pas silencieusement remplacé par une calibration.
 
-## Bonnes pratiques de faits encyclopédiques
+## Reprises et réemploi
 
-- Formuler des énoncés précis, autonomes et attribués.
-- Conserver hypothèses, exceptions, dates, unités et limites de la source.
-- Éviter les assertions vagues, les synthèses inventées et les citations hors contexte.
-- Ne pas reproduire comme faits indépendants plusieurs paraphrases d'un même énoncé.
-- Déclarer honnêtement les parties de source non traitées.
+Une décision HOLD ou un blocage documentaire peut être réexaminé avec une justification. Les faits acceptés lors d'un retour partiel restent conservés. La contre-analyse est indépendante de l'import ENR et liée au corpus exact ; elle ne devient pas une nouvelle acquisition sans passage par le contrat approprié. Le réemploi d'une facette conserve la preuve existante.
 
-## Reprises sûres
+## Six axes de maturation
 
-**`HOLD`** : garder le candidat en attente d'un contexte suffisant. **`PARTIAL`** : conserver les faits valides et cibler les lacunes ou erreurs. **`SUPERSEDED`** : l'ancienne proposition reste historiquement identifiable lorsqu'une correction la remplace.
+| Axe | Question documentaire |
+|---|---|
+| Couverture | Quels concepts possèdent des acquisitions étayées ? |
+| Profondeur | Quelle richesse de faits et de relations est observable ? |
+| Fiabilité | Quels signaux de qualité et de revue sont disponibles ? |
+| Diversité | Les sources, sujets et relations sont-ils variés ? |
+| Cohérence | Quels points nécessitent une revue, notamment les valeurs divergentes ? |
+| Validation / traçabilité | Les preuves et révisions sont-elles résolubles, les avis distingués ? |
 
-Une nouvelle extraction doit rester liée à la bonne **page/révision/empreinte/profil**. Le réemploi d'un article dans un autre concept ne prouve pas que tous les faits soient transférables tels quels.
+Les axes reprennent les repères de pilotage du projet ; les calculs exacts et leur qualification dépendent de la version. Les données non mesurées restent N/D. Une contradiction possible est un signal, pas un verdict automatique. Les sections citées par la mission et celles antérieurement offertes dans le pack peuvent être distinguées. Les objectifs sont facultatifs, sans arrêt automatique de production en fonction d'un quota. Le dossier de démonstration est un dossier de revue privé, pas une certification UNESCO.
 
-## Mesures d'avancement
-
-À afficher séparément :
-
-- volume de candidats examinés ;
-- paires sélectionnées et enrichies ;
-- propositions privées, citations et erreurs ;
-- couverture documentaire par concept et par source ;
-- statut des contrôles probants, lorsque ceux-ci existent réellement.
-
-Une jauge documentaire ou une moyenne de pourcentages **ne doit pas** être libellée « complétude scientifique » sans objectifs et protocole d'évaluation explicitement définis.
-
-### Sources du snapshot
-
-`docs/v32/docs/11_REFERENCE_V8_IA/09_QUALITE_REPRISES_RENDEMENT.md`, `encyk_v32/pipeline.py`, `docs/v32/docs/10_SYSTEME_MASSIF_20261117/06_CONTROLES_DONNEES_ET_PROMPTS.md`.
-
-[[Workflow-de-production]] · [[Limites-et-feuille-de-route]]
+[[SmartAudit]] · [[Workflow-de-production]] · [[Limites-et-feuille-de-route]]

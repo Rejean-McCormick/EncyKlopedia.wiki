@@ -1,55 +1,32 @@
-# Registre privé, états et provenance
+# Registre privé et provenance
 
-## Le registre de travail
+V9 utilise un registre SQLite natif `encyk.v9.registry/3`. Une génération isole son patrimoine et ses artefacts. Les acquisitions historiques ne sont pas automatiquement réintroduites dans une génération neuve.
 
-Le noyau V32.2 utilise un **registre SQLite local** versionné `encyk.local-manager.v32/2`. Ce registre gère notamment les branches, concepts, candidats, décisions, missions, propositions, citations, résultats d'extraction, reçus et erreurs d'import.
+## Modèle logique
 
-**Ce registre n'est pas le canon Kristal.** Une proposition existe en tant qu'objet de travail interne, même si elle n'a pas été revue, acceptée ou publiée.
-
-## Relations de base
-
-```text
-branches ──< branch_concepts >── concepts
-    │                                 │
-    └──────── candidates ─────────────┘
-                  │
-                decisions
-                  │
-              jobs / items
-                  │
-              propositions
-                  ├── proposal_concepts
-                  ├── proposal_citations
-                  └── occurrences / provenance
+```mermaid
+graph TD
+  N[Entités / personnes] --> A[Assertions]
+  A --> F[Facettes branche/concept]
+  A --> P[Preuves localisées]
+  S[Source et révision immuables] --> P
+  P --> O[Occurrences de mission]
+  M[Missions] --> O
+  M --> R[Réservations et reçus]
 ```
 
-Le candidat est identifié à l'échelle `branche × concept × page`. L'import de faits préserve en particulier les liens vers la **source**, les révisions et les IDs autorisés par la mission.
+Les tables de travail documentées comprennent notamment `nodes`, `node_labels`, `sources`, `claims`, `claim_facets`, `evidence`, `occurrences`, `candidates`, `missions`, `reservations`, `deposits` et `receipts`. Il s'agit d'un aperçu : le schéma effectivement livré dans `store.py` reste la référence.
 
-## États rencontrés dans la documentation V32.2
+## Invariants
 
-| Objet | États ou exemples | Interprétation |
-|---|---|---|
-| Décision de sélection | `SELECT`, `REJECT`, `HOLD` | Pertinence documentaire |
-| Proposition | `DRAFT`, `UNASSIGNED`, `SUPERSEDED` | État privé de la proposition |
-| Mission | `READY`, `SENT`, `DONE`, `PARTIAL`, `REVIEW_REQUIRED`, `DONE_EMPTY` | Suivi et reprise du travail |
-| Couverture d'article | `processed`, `incomplete`, `blocked`, `no_relevant_claim` | Degré de traitement du document |
+- Une source épinglée conserve page, révision, contenu et empreinte. Une nouvelle révision est distincte.
+- Une assertion possède une identité commune ; les facettes et preuves ne la dupliquent pas.
+- Une réservation globale de page empêche plusieurs postes de traiter simultanément la même page, y compris selon des révisions différentes.
+- Le reçu, le dépôt brut et l'empreinte permettent d'identifier les retours et de garantir un rejeu sans doublon.
+- Les acquisitions validées et les erreurs historiques sont conservées ; une reprise n'est pas une purge.
 
-Ces noms reflètent la documentation du snapshot ; vérifier la liste exacte dans le code de la version en service avant de déclencher une transition.
+Les états opérationnels comprennent notamment PREPARING, READY et SENT pour les missions ouvertes, et PENDING, SELECTED, HOLD, BLOCKED ou NOISE_FILTERED pour les candidats. Consulter le contrat de version pour la liste complète et les transitions autorisées.
 
-## Intégrité et révisions
+La navigation inverse est dérivée des relations existantes. Une contradiction privée peut être conservée avec ses preuves ; la présence d'une preuve littérale ne vaut pas validation scientifique. Aucun état du registre privé ne confère automatiquement une admission KQ/KP/KA/KS.
 
-- Conserver les **réponses brutes**, leurs identifiants, les hash et les reçus.
-- Distinguer un **renvoi idempotent** d'une soumission différente et conflictuelle.
-- Préserver les erreurs pour reprise au lieu de supprimer les données qui ont déjà passé les contrôles.
-- Ne pas modifier un ancien Wikitext/révision associé à une mission terminée.
-- Ne pas attribuer de statut canonique sans l'autorité de l'Authoring Kit.
-
-## Prudence dans les interventions
-
-`encyk_v32/sql.py` contient les opérations d'ouverture et de migration du registre. Pour un simple audit, préférer une **connexion explicitement en lecture seule**. Les outils et commandes de production ne sont pas tous en lecture seule.
-
-### Sources du snapshot
-
-`encyk_v32/sql.py`, `encyk_v32/pipeline.py`, `MISE_A_JOUR_V32_2.md`, `docs/v32/docs/11_REFERENCE_V8_IA/08_MODELE_TECHNIQUE.md`.
-
-[[Qualite-et-reprises]] · [[Federation-Kristal-et-diK]]
+[[Human-Mesh]] · [[SmartAudit]] · [[Federation-Kristal-et-diK]]

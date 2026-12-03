@@ -1,60 +1,42 @@
-# Architecture et composants
+# Architecture et composants V9
 
-## Carte logique
-
-```text
-Thésaurus UNESCO et mappings P3916 candidats
-             │
-       branch_concepts
-             │
-Wikidata/Skope ─┐
-                ├─> Découverte indexée ─> Sélection SEL
-Wikipédia/index┘                             │
-          │                                 SELECT
-   Wikitext source                             │
-          └────────────> Enrichissement ENR ───┘
-                               │
-                Propositions + citations privées
-                               │
-                        Revue / reprise
-                               │
-               [Admission Kit QUALIFIÉE : future]
-                               │
-                   États Kristal approuvés
-                               │
-             [Publication autorisée : future]
-                               │
-                  Lecteur EncyKlopedia
+```mermaid
+graph TD
+  U[UNESCO : 88 perspectives] --> D[Découverte indexée]
+  W[Wikidata compact] --> H[Human Mesh]
+  H --> D
+  I[Index Wikipédia] --> D
+  D --> S[SEL]
+  S --> E[ENR]
+  X[Source originale et révision] --> E
+  E --> R[Registre privé commun]
+  R --> H
+  R --> F[Facettes UNESCO]
+  R --> A[SmartAudit et revues]
+  R --> P[Projections privées]
 ```
 
-**Les étapes entre crochets indiquent une frontière ou une capacité à qualifier**, non une écriture canonique déjà ouverte.
+La Station orchestre dix postes, la découverte, les packs et les retours. Le patrimoine est stocké dans un registre SQLite local indépendant ; les corpus et index externes sont consultés en lecture seule. Les preuves et les occurrences sont distinguées des assertions. Le Human Mesh alimente la découverte et s'enrichit au fur et à mesure des acquisitions.
 
-## Modules principaux du dépôt
+## Carte du code de référence DEV.7
 
-| Répertoire / fichier | Responsabilité vérifiable |
+| Fichier dans la distribution | Responsabilité documentée |
 |---|---|
-| `encyk_v32/config.py` | Paramètres locaux et chemins d'index |
-| `encyk_v32/sql.py` | Registre SQLite V32.2, accès aux données et sources en lecture seule |
-| `encyk_v32/sources.py` | Import UNESCO, découverte Wikidata/Wikipédia, pistes complémentaires |
-| `encyk_v32/pipeline.py` | Préparation des ZIP, import, validation et reprise des missions |
-| `encyk_v32/federation.py` | Inventaire et vues fédérées de lecture, pas admission du canon |
-| `encyk_v32/cli.py`, `ui.py`, `doctor.py` | CLI, interface graphique, diagnostic |
-| `src/server.mjs`, `src/catalog.mjs`, `src/research.mjs` | Lecteur Node local et contrôle des vues de recherche privées |
-| `tools/`, `ecosystem/`, `archive/` | Outils spécialisés, références et héritage à évaluer séparément |
-| `tests_v32/`, `tests/`, `.github/workflows/` | Tests et configuration CI |
-| `docs/`, `docs/v32/` | Contrats, architecture, analyses de versions et provenance |
+| `ENCYK_V9.py` | CLI et lancement de la Station |
+| `encyk_v9/engine.py`, `store.py` | Cycle de production, registre, réservations, imports |
+| `encyk_v9/references.py`, `mesh.py`, `reader/` | Index, expansion humaine, accès Wikidata intégral |
+| `encyk_v9/sdk.py`, `validation.py`, `codec.py` | Contrats, contrôle des retours, sérialisation et ZIP |
+| `encyk_v9/server.py`, `services.py`, `station.html` | Interface locale, API et file d'opérations |
+| `encyk_v9/noise.py`, `quality.py`, `reuse.py` | Filtrage, signaux de revue, réemploi justifié |
+| `encyk_v9/library.py`, `clipboard.py` | Bibliothèque et transfert de missions |
+| `encyk_v9/admin.py`, `audit_metrics.py`, `health.py` | Diagnostic, mesures et protection des écritures |
+| `encyk_v9/projections.py` | Projections privées et frontière partenaire |
+| `references/`, `tests/`, `tools/` | Catalogue, références, recettes et outils |
 
-## Répartition d'autorité
+Cette carte décrit la distribution de référence annoncée, pas la présence de ces fichiers dans le dépôt distant GitHub. Le code réellement extrait prime pour les signatures et comportements exacts.
 
-- **EncyK** possède son registre d'acquisition privé : décisions, candidats, missions, propositions, erreurs et reçus.
-- **UNESCO** fournit les concepts du thésaurus, non les vérités encyclopédiques d'une page.
-- **Skope / Wikidata** apportent des relations et des candidats; leurs index ne sont pas des preuves de texte Wikipédia.
-- **Médiathèque / index Wikipédia** identifient les documents et leurs révisions; le contenu original est requis pour la citation.
-- **Kristal Framework / Authoring Kit** demeure l'autorité éventuelle d'admission sémantique.
-- **diK / GF** relèvent d'une chaîne linguistique distincte à qualifier.
+## Frontières
 
-Voir aussi [[Federation-Kristal-et-diK]], [[Sources-et-index]] et [[Lecteur-Node-et-publication]].
+UNESCO classe ; Wikidata identifie et suggère des relations ; Wikipédia fournit le document révisé ; EncyK conserve les acquisitions privées ; les partenaires Kristal disposent de leurs propres contrats et autorités. Une projection dérivée ne constitue pas une admission.
 
-### Sources du snapshot
-
-`docs/v32/docs/01_ECOSYSTEME/01_DEPOTS_ROLES.md`, `docs/v32/docs/11_REFERENCE_V8_IA/04_PROGRAMMES_ET_CAPACITES.md`, `docs/ARCHITECTURE.md`, `encyk_v32/`.
+[[Registre-et-provenance]] · [[Sources-et-index]] · [[Station-V9-et-campagnes]]

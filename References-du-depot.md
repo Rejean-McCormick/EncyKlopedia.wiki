@@ -1,39 +1,30 @@
-# Références et hiérarchie des sources
+# Références et statut documentaire
 
-Cette édition a été construite **à partir de l'archive utilisateur `znapshot_EncyKlopedia_11241552.zip`**, reçue le **24 novembre 2026**. Elle décrit le contenu de ce snapshot, sans prétendre accéder au registre Windows vivant ni au dépôt distant GitHub.
+**Édition du wiki : 3 décembre 2026.** Cible : EncyKlopedia V9 DEV.7, documentation finale V9 2.0.
 
-## Priorités documentaires
+Cette actualisation repose sur le wiki source reçu dans `EncyKlopedia.wiki.zip` et sur le bilan de développement DEV.7 établi dans la conversation de livraison (code, qualifications et mesures rapportées). Le ZIP cumulatif précédent n'a pas pu être rouvert dans cette session : les nouveaux textes sont une synthèse de cette livraison rapportée, et non un nouvel audit exhaustif de ses fichiers. Aucun test du moteur n'a été relancé pour cette édition du wiki. L'état du dépôt distant et du poste Windows n'a pas été vérifié.
 
-| Portée | Source dans le dépôt |
+## Références à consulter dans le pack cumulatif
+
+| Ressource | Usage |
 |---|---|
-| Présentation et frontières | `README.md`, `AGENTS.md` |
-| Comportement du noyau V32.2 | `encyk_v32/*.py`, `MISE_A_JOUR_V32_2.md` |
-| Contrats V32 et référence IA/V8 | `docs/v32/docs/11_REFERENCE_V8_IA/00_INDEX.md` et chapitres associés |
-| Inventaires des générations et sources | `docs/v32/docs/10_SYSTEME_MASSIF_20261117/`, `docs/v32/docs/01_ECOSYSTEME/` |
-| Architectures et identité canonique | `docs/v32/docs/09_FEDERATION_KRISTAL/`, `docs/ARCHITECTURE.md` |
-| Lecteur Node alpha | `package.json`, `src/`, `public/`, `tests/` |
-| Publication et restrictions | `docs/RELEASE_GATES.md`, `docs/PRIVATE_V11_PACK_PREFLIGHT.md` |
-| CI | `.github/workflows/ci.yml`, `.github/workflows/v32-python.yml` |
-| GitHub et précautions de publication | `docs/GITHUB_SETUP.md` |
-| Interop diK V5.9 | `docs/v32/docs/13_DIK_INTEROP/` |
+| `PACK_CUMULATIF.md` | Guide d'entrée |
+| `DOCUMENTATION_V9_INTEGRALE.md` | Documentation intégrale |
+| `docs/v9/00_INDEX.md` et chapitres | Spécification structurée et contrats |
+| `encyk_v9/`, `ENCYK_V9.py` | Code effectif |
+| `LISEZ_MOI.md`, `config.example.json` | Configuration et démarrage |
+| `references/` | Catalogue et bibliothèque |
+| `TODO_V9.csv`, `COUVERTURE_IMPLEMENTATION.md` | État des exigences et limites |
+| `QUALIFICATION.txt`, `BENCHMARK_COMBINE_DEV7.json` | Preuves locales de la livraison |
+| `RECETTE_TERRAIN.md`, `QUALIFIER_TERRAIN.ps1` | Qualification réelle à exécuter |
+| `MANIFEST_LIVRAISON.json`, `VERIFIER_LIVRAISON.py` | Intégrité de la distribution |
 
-## Conventions de lecture
+Nom annoncé du pack : `ENCYK_V9_PACK_CUMULATIF_DEV7.zip`. Le wiki ne constitue pas une copie de ce pack ni une preuve de présence des fichiers dans GitHub.
 
-**[CODE DU SNAPSHOT]** : présent et inspectable dans cette archive.
+## Ordre de priorité
 
-**[DOCUMENTÉ]** : affirmé par une documentation du dépôt mais pas nécessairement requalifié sur l'installation locale.
+Pour les contrats, le code et le pack concret prévalent. Pour les exigences, consulter la documentation structurée et le TODO de la même livraison. Les résultats de test datés ne valent que pour leur périmètre. Le terrain et les autorisations partenaires requièrent leurs propres preuves.
 
-**[HISTORIQUE]** : décrit un ancien module ou une ancienne génération.
+Les anciens noms [[Demarrage-V32]] et [[Station-V8-et-campagnes]] sont conservés comme repères de navigation, sans imposer leurs procédures à V9. Le lecteur Node alpha reste distinct.
 
-**[OBJECTIF]** : architecture, protocole ou qualification envisagés.
-
-**[INCONNU]** : état de l'installation réelle, version distante, performance sur corpus vivant ou admission jamais démontrée.
-
-Le code installé et les instructions d'une mission concrète priment sur un exemple historique. Une documentation n'est pas une preuve d'exécution.
-
-## Documentation GitHub
-
-- [Créer ou modifier des pages de Wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages)
-- [Personnaliser la barre latérale et le pied de page](https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki)
-
-[[Contribuer-et-tracer]] · [[Home]]
+[[Home]] · [[Contribuer-et-tracer]]

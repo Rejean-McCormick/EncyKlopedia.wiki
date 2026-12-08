@@ -1,5 +1,7 @@
 # Qualification et feuille de route
 
+> **Référence historique V9/V8 ou antérieure.** Cette page conserve le contenu de l’export d’origine; ne pas l’utiliser comme recette ou preuve de qualification V10. Pour le snapshot actuel, voir [[Architecture-V10]], [[Station-V10-et-postes-IA]], [[RC4-Qualite-et-exploitation]] et [[Demarrage-et-qualification-V10]].
+
 V9 DEV.7 est un candidat de développement consolidé. L'objectif n'est pas de déclarer la V9 terminée sur la seule base du nombre de tests, mais de vérifier les exigences documentées et les parcours réels.
 
 **Bilan rapporté : 62 exigences LOCAL_OK sur 76 (81,6 %), 10 PARTIEL, 4 ENV_REEL.** LOCAL_OK qualifie le scénario local ciblé, pas toute une famille fonctionnelle. Le TODO intégral reste dans le pack cumulatif.

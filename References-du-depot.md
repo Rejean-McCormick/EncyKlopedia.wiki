@@ -1,5 +1,7 @@
 # Références et statut documentaire
 
+> **Référence historique V9/V8 ou antérieure.** Cette page conserve le contenu de l’export d’origine; ne pas l’utiliser comme recette ou preuve de qualification V10. Pour le snapshot actuel, voir [[Architecture-V10]], [[Station-V10-et-postes-IA]], [[RC4-Qualite-et-exploitation]] et [[Demarrage-et-qualification-V10]].
+
 **Édition du wiki : 3 décembre 2026.** Cible : EncyKlopedia V9 DEV.7, documentation finale V9 2.0.
 
 Cette actualisation repose sur le wiki source reçu dans `EncyKlopedia.wiki.zip` et sur le bilan de développement DEV.7 établi dans la conversation de livraison (code, qualifications et mesures rapportées). Le ZIP cumulatif précédent n'a pas pu être rouvert dans cette session : les nouveaux textes sont une synthèse de cette livraison rapportée, et non un nouvel audit exhaustif de ses fichiers. Aucun test du moteur n'a été relancé pour cette édition du wiki. L'état du dépôt distant et du poste Windows n'a pas été vérifié.

@@ -1,5 +1,7 @@
 # Human Mesh — tissu humain transversal
 
+> **Référence historique V9/V8 ou antérieure.** Cette page conserve le contenu de l’export d’origine; ne pas l’utiliser comme recette ou preuve de qualification V10. Pour le snapshot actuel, voir [[Architecture-V10]], [[Station-V10-et-postes-IA]], [[RC4-Qualite-et-exploitation]] et [[Demarrage-et-qualification-V10]].
+
 Le Human Mesh constitue le socle d'exploration humaine de V9, commun aux 88 perspectives UNESCO. L'espace 89 est une vue transversale et non une branche supplémentaire du thésaurus.
 
 ## Identité et contribution
@@ -24,3 +26,15 @@ Le nombre de personnes actives dans le registre est différent du nombre de suje
 La notice Wikidata complète est consultable par le lecteur rapide et son localisateur qualifié, sans balayage intégral du dump. La lecture d'une fixture JSON non compressée a été rapportée comme réussie ; la lecture réelle du BZIP2 demeure une exigence de terrain (Q47).
 
 [[Branches-UNESCO]] · [[Sources-et-index]] · [[Registre-et-provenance]]
+
+## État V10 RC4 — INDUSTRIEL-13 à 15 (8 décembre 2026)
+
+Le journal propriétaire signale `ACQUISITION_COMPLETE` pour les 4 076 053 humains prioritaires, répartis en 4 077 partitions (7 307 878 273 octets gzip). Le profil total comprend 13 698 248 humains, dont 9 622 195 en réserve. Ces chiffres sont **rapportés**, non vérifiés sur les fichiers terrain dans cet overlay.
+
+- **INDUSTRIEL-13 :** les nouveaux ENR consultent le profil global achevé via des requêtes SQLite par QID. Les anciennes missions et les anciens lots FOUNDATION restent intacts. Le contexte est limité à 100 nœuds/source, 30 arêtes par sens/nœud, 200 relations/source et 4 000 relations/mission. Un profil inachevé conserve le comportement antérieur ; une génération complète incohérente est refusée. Aucun élargissement des identités/PID autorisés ni de l'autorité des preuves.
+- **INDUSTRIEL-14 :** projection native compacte reprenable, avec contrôles avant et après restauration. Le journal rapporte un pilote intégré de 5 000 humains / 5 partitions ; cela ne démontre pas une projection globale achevée.
+- **INDUSTRIEL-15 :** index SQLite privé dérivé, indépendant de la campagne compacte, limité aux partitions commises du point de reprise. Les résultats renvoient aux assertions et aux preuves natives revérifiées, sans duplication des preuves JSON. Les cibles de qualificateurs ne sont pas indexées en sens inverse.
+
+Pour les commandes, contraintes de stockage et qualification, voir [[RC4-Qualite-et-exploitation]]. Aucun build Kit, consolidation Manager, admission canonique ou publication ne résulte de ces opérations. L'intégration automatique de l'index compact dans MESH/ENR reste ouverte.
+
+Sources : `docs/v10/MISE_A_JOUR_INDUSTRIELLE_13.md`, `14.md` et `15.md` (même préfixe), `docs/v10/LISTE_CLOTURE_INDUSTRIELLE.md`, `encyk_v10/mission_support.py`.

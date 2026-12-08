@@ -1,5 +1,7 @@
 # Qualification sur les ressources réelles
 
+> **Référence historique V9/V8 ou antérieure.** Cette page conserve le contenu de l’export d’origine; ne pas l’utiliser comme recette ou preuve de qualification V10. Pour le snapshot actuel, voir [[Architecture-V10]], [[Station-V10-et-postes-IA]], [[RC4-Qualite-et-exploitation]] et [[Demarrage-et-qualification-V10]].
+
 La recette terrain V9 DEV.7 permet de sortir des seules validations synthétiques, sans modifier le registre de production. Le script `QUALIFIER_TERRAIN.ps1` vérifie la livraison et lance `tools/qualify_environment.py` dans une génération séparée.
 
 ## Prévol standard

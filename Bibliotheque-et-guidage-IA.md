@@ -1,5 +1,7 @@
 # Bibliothèque et guidage des IA
 
+> **Référence historique V9/V8 ou antérieure.** Cette page conserve le contenu de l’export d’origine; ne pas l’utiliser comme recette ou preuve de qualification V10. Pour le snapshot actuel, voir [[Architecture-V10]], [[Station-V10-et-postes-IA]], [[RC4-Qualite-et-exploitation]] et [[Demarrage-et-qualification-V10]].
+
 V9 privilégie une IA qui s'imprègne du corpus et produit une empreinte Kristal fidèle, plutôt qu'un ensemble de contraintes répétitives qui réduisent la richesse documentaire. La bibliothèque commune donne le cadre ; la mission fournit les documents et les limites exactes de l'acquisition.
 
 ## Bibliothèque de référence

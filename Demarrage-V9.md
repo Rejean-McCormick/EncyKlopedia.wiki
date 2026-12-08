@@ -1,5 +1,7 @@
 # Démarrage V9 — pilote isolé
 
+> **Référence historique V9/V8 ou antérieure.** Cette page conserve le contenu de l’export d’origine; ne pas l’utiliser comme recette ou preuve de qualification V10. Pour le snapshot actuel, voir [[Architecture-V10]], [[Station-V10-et-postes-IA]], [[RC4-Qualite-et-exploitation]] et [[Demarrage-et-qualification-V10]].
+
 La distribution de référence est `ENCYK_V9_PACK_CUMULATIF_DEV7.zip`. Elle réunit le code autonome DEV.7, la documentation finale 2.0, les tests, les références et la recette. Le wiki ne contient ni cette distribution ni un installateur de production.
 
 ## Préconditions

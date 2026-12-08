@@ -1,5 +1,7 @@
 # Les 88 perspectives UNESCO
 
+> **Référence historique V9/V8 ou antérieure.** Cette page conserve le contenu de l’export d’origine; ne pas l’utiliser comme recette ou preuve de qualification V10. Pour le snapshot actuel, voir [[Architecture-V10]], [[Station-V10-et-postes-IA]], [[RC4-Qualite-et-exploitation]] et [[Demarrage-et-qualification-V10]].
+
 Le catalogue de référence V9 comporte **88 branches et 4 500 concepts**. Une branche est un périmètre de découverte, de sélection, de navigation et de pilotage, pas un article unique ni une identité sémantique indépendante.
 
 | Objet | Signification |

@@ -1,41 +1,34 @@
-# EncyKlopedia V9
+# EncyKlopedia V10
 
-**Une encyclopédie structurée autour des humains, de leurs contributions et de leurs relations avec les connaissances.**
+**Construire un patrimoine documentaire commun sous forme de Kristals natifs, interconnectés et indépendants des applications.**
 
-EncyKlopedia construit un patrimoine documentaire commun à partir de Wikipédia, Wikidata et du thésaurus UNESCO. Les **88 branches et 4 500 concepts** constituent des perspectives sur ce patrimoine ; le **Human Mesh**, appelé espace 89, en est le tissu relationnel transversal. Une personne, une source et une assertion ne sont pas dupliquées simplement parce qu'elles intéressent plusieurs branches.
+EncyKlopedia organise la production encyclopédique à partir de Wikipédia, Wikidata et du thésaurus UNESCO. Les 88 branches et les 4 500 concepts constituent la liste initiale de dossiers candidats, non un inventaire de Kristals déjà constitués. Le Human Mesh demeure le socle humain et spatiotemporel.
 
-## État du projet — 3 décembre 2026
+## État du snapshot — 8 décembre 2026
 
-La référence de développement est **V9 DEV.7** (`9.0.0-dev.7`), avec la documentation finale V9 2.0. C'est une livraison autonome de développement, pas une version de production qualifiée ni une mise à jour de la base V8. Le registre natif utilise le schéma `encyk.v9.registry/3`.
+Le dépôt fourni contient **10.0.0-rc.4**, avec les compléments **RC4-CONTEXTE-1** et **RC4-POSTES-1**. Le code V9 est conservé séparément; son registre n'est pas activé par la Station V10. Il ne s'agit ni d'une migration de production ni d'une qualification Windows acquise.
 
-| Indicateur de qualification rapporté | Résultat |
-|---|---:|
-| Scénarios automatisés réussis | 127 / 128 |
-| Échecs | 0 |
-| Scénario navigateur non exécuté | 1 |
-| Exigences validées localement | 62 / 76 |
-| Exigences partielles | 10 |
-| Exigences nécessitant le terrain | 4 |
-
-Les chiffres proviennent du bilan de livraison DEV.7 ; ils ne sont pas des mesures du registre vivant ni une nouvelle exécution des tests. Voir [[Tests-et-CI]] et [[Limites-et-feuille-de-route]].
-
-## Parcours
-
-| Pour… | Page |
+| Phase | Finalité |
 |---|---|
-| Comprendre le modèle | [[Projet-et-perimetre]] · [[Architecture-et-composants]] |
-| Explorer les humains et leurs contributions | [[Human-Mesh]] · [[Branches-UNESCO]] |
-| Préparer un pilote isolé | [[Demarrage-V9]] · [[Qualification-terrain]] |
-| Produire avec dix conversations | [[Station-V9-et-campagnes]] · [[Workflow-de-production]] |
-| Assimiler le corpus et restituer une empreinte Kristal | [[Contrats-SEL-ENR]] · [[Bibliotheque-et-guidage-IA]] |
-| Examiner les preuves, les filtres et la qualité | [[Registre-et-provenance]] · [[Qualite-et-reprises]] |
-| Diagnostiquer la production | [[SmartAudit]] · [[Exploitation-et-securite]] |
-| Relier les partenaires sans confondre leurs autorités | [[Federation-Kristal-et-diK]] · [[Lecteur-Node-et-publication]] |
+| FOUNDATION | Constituer le Human Mesh. |
+| MESH | Étendre ce socle et définir les dossiers candidats des 88 branches. |
+| MASSIVE | Acquérir et enrichir les dossiers définis via les composants partenaires et des campagnes bornées. |
+
+Le snapshot du 8 décembre ajoute les lots INDUSTRIEL-13 à 15 : contexte ENR du Human Mesh global, projection native compacte reprenable et index privé SQLite. Le journal signale une acquisition prioritaire achevée ; la projection globale, la qualification indépendante et l’admission restent ouvertes. Voir [[Human-Mesh]] et [[RC4-Qualite-et-exploitation]] pour les commandes et les limites.
+
+## Parcours actuel
+
+- [[Architecture-V10]] — responsabilités, frontières et composants.
+- [[Demarrage-et-qualification-V10]] — installation sur une copie et parcours terrain.
+- [[Station-V10-et-postes-IA]] — centre de production, dix postes, bibliothèque permanente et circulation des missions.
+- [[RC4-Qualite-et-exploitation]] — SDK, Human Mesh, NOISE, réapprovisionnement, compléments et SmartAudit.
+
+## Documentation antérieure
+
+Les pages V9 et V8 restent consultables pour comprendre les mécanismes historiques. Voir [[Demarrage-V9]], [[Station-V9-et-campagnes]], [[Contrats-SEL-ENR]], [[Human-Mesh]], [[Branches-UNESCO]], [[Registre-et-provenance]], [[SmartAudit]], [[Tests-et-CI]] et [[References-du-depot]]. Les chiffres de qualification V9 ne se transfèrent pas à V10.
 
 ## Principes
 
-L'acquisition vise la richesse documentaire et la fidélité au corpus. Les contrôles sont placés aux frontières stratégiques : identité des missions, provenance, cohérence des écritures et séparation des autorités. Les signaux de qualité servent à orienter le travail ultérieur, pas à imposer un quota de faits ni à certifier scientifiquement les contenus.
+EncyKlopedia décide de sa stratégie documentaire, mais ne remplace pas le Framework, Arketype, Skope, Kristalizer, Authoring Kit ni Manager. La collecte, les retours IA et les projections ne confèrent aucune admission canonique ou autorisation de publication. Voir [[Architecture-V10]].
 
-Une assertion privée, même correctement citée, n'est pas une admission canonique. Aucune publication publique n'est autorisée par la seule production V9.
-
-[[Glossaire]] · [[References-du-depot]]
+Sources : `LISEZ_MOI_V10.md`, `docs/v10/SYSTEME_CIBLE.md`, `docs/v10/RC4_CUMULATIVE.md`, `docs/v10/MISE_A_JOUR_POSTES_V1.md`.

@@ -1,5 +1,7 @@
 # Projet et périmètre
 
+> **Référence historique V9/V8 ou antérieure.** Cette page conserve le contenu de l’export d’origine; ne pas l’utiliser comme recette ou preuve de qualification V10. Pour le snapshot actuel, voir [[Architecture-V10]], [[Station-V10-et-postes-IA]], [[RC4-Qualite-et-exploitation]] et [[Demarrage-et-qualification-V10]].
+
 EncyKlopedia organise l'acquisition de connaissances encyclopédiques sous une forme structurée, consultable et traçable. V9 privilégie une base sémantique commune centrée sur les humains plutôt qu'une juxtaposition de patrimoines indépendants par discipline.
 
 ## Les unités de connaissance

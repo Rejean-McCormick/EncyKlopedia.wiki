@@ -1,5 +1,7 @@
 # Contribuer et documenter une évolution
 
+> **Référence historique V9/V8 ou antérieure.** Cette page conserve le contenu de l’export d’origine; ne pas l’utiliser comme recette ou preuve de qualification V10. Pour le snapshot actuel, voir [[Architecture-V10]], [[Station-V10-et-postes-IA]], [[RC4-Qualite-et-exploitation]] et [[Demarrage-et-qualification-V10]].
+
 ## Référence de développement
 
 Utiliser le pack cumulatif V9, la documentation finale 2.0 et la matrice `TODO_V9.csv`. Consulter `docs/v9/00_INDEX.md`, `DOCUMENTATION_V9_INTEGRALE.md` et les contrats exacts avant de modifier le code. Ne pas assimiler un ancien exemple V32 ou V8 à une interface V9.

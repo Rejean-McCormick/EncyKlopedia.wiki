@@ -1,3 +1,7 @@
+<!-- koa-sentient-linguistic-20261221:begin -->
+> **Orientation linguistique (21 décembre 2026, candidate).** Garde et accès aux sources textuelles, index et ressources lexicales; parcours de contenu assisté par IA distinct du profil SenTient strict. Voir [[SenTient-et-ressources-linguistiques]] pour la cible, les limites et les routes vers les sources propriétaires.
+<!-- koa-sentient-linguistic-20261221:end -->
+
 # EncyKlopedia V10
 
 **Construire un patrimoine documentaire commun sous forme de Kristals natifs, interconnectés et indépendants des applications.**

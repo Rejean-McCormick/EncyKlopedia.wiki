@@ -1,3 +1,7 @@
+<!-- koa-sentient-linguistic-20261221:begin -->
+> **Orientation linguistique (21 décembre 2026, candidate).** Garde et accès aux sources textuelles, index et ressources lexicales; parcours de contenu assisté par IA distinct du profil SenTient strict. Voir [[SenTient-et-ressources-linguistiques]] pour la cible, les limites et les routes vers les sources propriétaires.
+<!-- koa-sentient-linguistic-20261221:end -->
+
 # Sources et index documentaires
 
 > **Référence historique V9/V8 ou antérieure.** Cette page conserve le contenu de l’export d’origine; ne pas l’utiliser comme recette ou preuve de qualification V10. Pour le snapshot actuel, voir [[Architecture-V10]], [[Station-V10-et-postes-IA]], [[RC4-Qualite-et-exploitation]] et [[Demarrage-et-qualification-V10]].

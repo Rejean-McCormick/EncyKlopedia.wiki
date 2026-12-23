@@ -4,6 +4,12 @@
 
 # EncyKlopedia V10
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **État vérifié du snapshot — 23 décembre 2026.** Le patrimoine lexical existant et le candidat RC4 R2 sont désormais documentés sans promouvoir leur provenance ni leur qualification.
+>
+> **Version/périmètre : ** 10.0.0-rc.4 ; candidat de travail r2 distinct. Lire [État vérifié du snapshot — 23 décembre 2026](Etat-du-snapshot-2026-12-23) pour les sources, les limites et les preuves datées.
+<!-- koa-wiki-source-review-20261223:end -->
+
 **Construire un patrimoine documentaire commun sous forme de Kristals natifs, interconnectés et indépendants des applications.**
 
 EncyKlopedia organise la production encyclopédique à partir de Wikipédia, Wikidata et du thésaurus UNESCO. Les 88 branches et les 4 500 concepts constituent la liste initiale de dossiers candidats, non un inventaire de Kristals déjà constitués. Le Human Mesh demeure le socle humain et spatiotemporel.

@@ -1,5 +1,9 @@
 # EncyKlopedia — SenTient et les ressources linguistiques
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **Complément du 23 décembre 2026.** Le guide du 23 décembre situe les index actifs hors du checkout : index compact Wikidata (table name et idx_name_norm), index Lexemes fr/en/sq et index/qualité du harvester. Les sauvegardes et fixtures ne sont pas un runtime. [État vérifié du snapshot — 23 décembre 2026](Etat-du-snapshot-2026-12-23).
+
+
 **Cible candidate — 21 décembre 2026.** Garde et accès aux sources textuelles, index et ressources lexicales; parcours de contenu assisté par IA distinct du profil SenTient strict.
 
 ## État actuel

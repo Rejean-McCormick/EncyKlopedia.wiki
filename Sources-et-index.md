@@ -4,6 +4,10 @@
 
 # Sources et index documentaires
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **Complément du 23 décembre 2026.** Préserver la langue du lexème parent, les identifiants L/S/F et les traits; les références candidates ne constituent pas un crosswalk canonique. Ne pas reconstruire les index pour les découvrir. [État vérifié du snapshot — 23 décembre 2026](Etat-du-snapshot-2026-12-23).
+
+
 > **Référence historique V9/V8 ou antérieure.** Cette page conserve le contenu de l’export d’origine; ne pas l’utiliser comme recette ou preuve de qualification V10. Pour le snapshot actuel, voir [[Architecture-V10]], [[Station-V10-et-postes-IA]], [[RC4-Qualite-et-exploitation]] et [[Demarrage-et-qualification-V10]].
 
 | Ressource | Fonction | Limite |
